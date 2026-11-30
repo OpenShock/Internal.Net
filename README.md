@@ -8,6 +8,10 @@ Internal shared .NET libraries for the OpenShock backend, consumed by the API an
 - **OpenShock.Internal.AspNet** — ASP.NET Core extensions
 - **OpenShock.Internal.DynamicLinq** — dynamic LINQ for PostgreSQL/EF Core
 
-## Support development!
+## Security
 
-You can support the OpenShock Dev Team here: [Sponsor OpenShock](https://github.com/sponsors/OpenShock)
+Found a security vulnerability? **Please do not open a public issue.** Report it privately as described in the [OpenShock security policy](https://github.com/OpenShock/.github/blob/master/SECURITY.md).
+
+## Sponsor
+
+You can support the OpenShock dev team here: [Sponsor OpenShock](https://github.com/sponsors/OpenShock)
